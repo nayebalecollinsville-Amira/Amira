@@ -402,5 +402,11 @@ function playSong(title, audioUrl) {
 </script>
 
 </body>
-</html>
+</html>amira-music/
+├── index.html
+└── songs/
+    ├── song1.mp3
+    ├── song2.mp3
+    ├── song3.mp3
+    └── song4.mp3
 
